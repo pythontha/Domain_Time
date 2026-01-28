@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files
+*.csv
+*.tsv
+*.txt
+*.parquet
+*.json
+*.log
+*.out
+
+# Directories
+sample_parquet_50/
+spark_output_stage1/
+stage/
+Tranco_file/
